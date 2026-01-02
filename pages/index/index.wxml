@@ -1,5 +1,13 @@
-<view class="weather-wrapper">
-  <view class="temp">12º</view>
-  <view class="weather">sunny</view>
-  <image class="weather-bg" src="/images/sunny-bg.png" mode="scaleToFill"></image>
+<view class="clothes-wrapper">
+  <view class="clothes-container">
+
+    <image class="clothes-bg" src="{{ image }}"></image>
+
+    <view class="clothes-title">{{title}}</view>
+
+    <view class="clothes-price">{{price}}</view>
+    <view class="clothes-description">{{description}}</view>
+    <view class="clothes-category">{{category}}</view>
+
+  </view>
 </view>
