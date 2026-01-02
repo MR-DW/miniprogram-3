@@ -1,5 +1,4 @@
-<!--index.wxml-->
-  <view class="title">
-  
-Hello World!
+  <view class="temp">
+    12º
   </view>
+  <view class="weather">sunny</view>
